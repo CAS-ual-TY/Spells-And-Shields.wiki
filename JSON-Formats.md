@@ -55,3 +55,70 @@ Json formats are explained here. The basics of Json are not shown, there are eno
 **Elements:**
 - `type`: The requirement.
 - `...`: Additional requirement settings.
+- See [Requirement Types](#requirement-types) for a list of options.
+
+## Requirement Types
+
+### Bookshelves
+
+**Format:**
+```jsonc
+{
+  "type": "spells_and_shields:bookshelves",
+  "bookshelves": Integer
+}
+```
+
+**Elements:**
+- `type`: `"spells_and_shields:bookshelves"` (do not change).
+- `bookshelves`: The amount of required bookshelves around the Enchanting Table. Max is 32 but it is recommended not to go above 30.
+
+### Advancement
+
+**Format:**
+```jsonc
+{
+  "type": "spells_and_shields:advancement",
+  "advancement": "<Advancement ID>"
+}
+```
+
+**Elements:**
+- `type`: `spells_and_shields:advancement` (do not change).
+- `advancement`: The advancement the player must achieve.
+
+**Example:**
+```jsonc
+{
+  "type": "spells_and_shields:advancement",
+  "advancement": "minecraft:nether/return_to_sender"
+}
+```
+
+### Item
+
+**Format:**
+```jsonc
+{
+  "type": "spells_and_shields:item",
+  "item": "<Item ID>",
+  "count": Integer,
+  "consume": Boolean
+}
+```
+
+**Elements:**
+- `type`: `spells_and_shields:item` (do not change).
+- `item`: The required item.
+- `count`: The required amount of said item.
+- `consume`: If this requirement is set in a node of a spell tree the item will be consumed when said node is learned.
+
+**Example:**
+```jsonc
+{
+  "type": "spells_and_shields:item",
+  "item": "minecraft:dragon_egg",
+  "count": 1,
+  "consume": false
+}
+```
