@@ -11,16 +11,20 @@ Configuration files are in your `.minecraft/config/spells_and_shields/` folder (
 ### Edit Spell Trees
 
 Open the `common.toml` configuration file. Now change the following values:
+
 - Set `loadSpellTrees` to `true`
 - Set `createDefaultSpellTrees` to `true`
 - Set `addDefaultSpellTrees` to `false`
+
 Now start the game and close it again. The files are now generated inside the `config/spells_and_shields/spell_trees/` folder and can be edited. They will be active on the next start of the game.
 
 ### Configure Spells
 
 Open the `common.toml` configuration file. Now change the following values:
+
 - Set `loadSpells` to `true`
 - Set `createSpells` to `true`
+
 Now start the game and close it again. The files are now generated inside the `config/spells_and_shields/spells/` folder and can be edited. They will be active on the next start of the game.
 
 ### Make Effect Spells Permanent
