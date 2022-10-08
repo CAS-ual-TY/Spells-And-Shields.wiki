@@ -1,6 +1,6 @@
 # Json Formats
 
-Json formats are explained here. The basics of Json are not shown, there are enough tutorials you can find on Google. Json Arrays may always be empty unless otherwise stated.
+JSON formats are explained here. The basics of JSON are not included, there are enough tutorials you can find on Google. Json Arrays may always be empty unless otherwise stated.
 
 ## Spell Trees
 
