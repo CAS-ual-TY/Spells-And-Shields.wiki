@@ -9,4 +9,4 @@ Built-in activations
 - `on_equip`
 - `on_unequip`
 
-SpellInstance stays on player after editing tree
+SpellInstance + node ids
