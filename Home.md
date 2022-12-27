@@ -9,4 +9,7 @@ Built-in activations
 - `on_equip`
 - `on_unequip`
 
+Built-in variables
+- `mana_cost`
+
 SpellInstance + node ids
