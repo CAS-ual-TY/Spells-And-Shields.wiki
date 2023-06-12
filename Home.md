@@ -6,4 +6,4 @@ If you want to check out the data generation mechanics (**MAIN version**) take a
 https://github.com/CAS-ual-TY/Spells-And-Shields/wiki/2.-Introduction-to-Spells-&-Spell-Trees
 
 If you are currently playing with Spells & Shields on a **LEGACY** version please check out the old "Home" page of this wiki on the right.
-https://github.com/CAS-ual-TY/Spells-And-Shields/wiki/7.-Home-(1.10.2-LEGACY)
+https://github.com/CAS-ual-TY/Spells-And-Shields/wiki/8.-Home-(1.10.2-LEGACY)
